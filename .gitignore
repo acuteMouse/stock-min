@@ -1,0 +1,36 @@
+# 数据目录（体积大，不入库）
+data/
+data_probe*/
+run_output.txt
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 缓存与工具
+.cache/
+.ruff_cache/
+.mypy_cache/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*~
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地配置（含 token 等敏感信息时手动保留，默认忽略）
+# 注意：config.json 当前只有限速参数，不含密钥，故正常提交
+# 若你往里加了 token，请取消下一行注释
+# config.json

@@ -1,0 +1,5 @@
+{
+  "rpm": 30,
+  "workers": 4,
+  "retries": 3
+}
