@@ -34,3 +34,7 @@ desktop.ini
 # 注意：config.json 当前只有限速参数，不含密钥，故正常提交
 # 若你往里加了 token，请取消下一行注释
 # config.json
+
+# 运行残留
+nohup.out
+*.out

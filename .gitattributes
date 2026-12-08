@@ -1,0 +1,17 @@
+# 统一换行符：仓库内文本一律 LF，防止 Windows 侧检入 CRLF 后脚本在 Linux 上失效
+* text=auto eol=lf
+
+# Windows 批处理必须保持 CRLF，否则 cmd.exe 个别场景（goto/label）会出错
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制文件不做换行转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.parquet binary
+*.npz binary
+*.zip binary
+*.gz binary
